@@ -29,7 +29,10 @@ Harshini A
 - Database integration
 - Student progress tracking
 - More practice questions and mock tests
+  
+## Project Screenshot
 
+![PrepNova Dashboard](PrepNova-Dashboard.png)
 ---
 
 **PrepNova – Your Future, Our Mission!**
